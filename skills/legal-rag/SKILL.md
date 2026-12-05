@@ -175,6 +175,16 @@ validity filter inside every arm.
    variants and "unnecessary clarification" on full-context gold items. A structured clarification mode cut false
    answers out of scope (28 → 12 of 46) and unknown-to-"no" (14 → 7 of 93), but asked for the missing fact in only
    9 of 93 variants and, on gold, lowered correct outcome 95.5 % → 83.2 %. Keep it off until both directions pass.
+9. **A/B a post-answer verifier on the same frozen draft.** Arm B adds one batched local verifier call for the whole
+   answer to arm A's identical draft, question and passages. Per subquestion, prove the legal premise (the passage
+   establishes this consequence for this actor, condition and date) and the case fact (the user supplied it)
+   separately. Score unsupported conclusions stopped and supported answers lost; report the sources the verifier
+   could see and its added p50/p95 latency. A quote or excerpt match is not entailment: a provision on what reasons
+   must contain does not establish the duty to give reasons. VFY1: unsafe fixed-packet answers 5/16 → 4/16,
+   independent answers 14/24 → 13/24; installed, unsafe first turns 3/4 → 0/4 but independent answers 6/12 → 3/12
+   when the reviewer saw citation previews. More withholding alone is not a win. See
+   [Saga #244](https://github.com/FactusConsulting/saga/issues/244) and, once merged, Saga main
+   `docs/eval/one-batched-verifier-vfy1.md`.
 
 ## 7. Where this project still falls short (2026-11-26)
 
