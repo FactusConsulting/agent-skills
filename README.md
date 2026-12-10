@@ -18,6 +18,7 @@ skills/<name>/SKILL.md    # one skill per directory, SKILL.md is the entry point
 | --- | --- |
 | `asd-std100` | Clear, unambiguous technical Danish inspired by ASD-STE100; not an official Danish standard. |
 | `d2-diagrams` | Create, validate, and render D2 diagrams. |
+| `dansk-formulering` | Short, precise Danish for documents people read and decide on: notater, indstillinger, resuméer, planer and bilag. |
 | `grill-me` | Stress-test a plan or design through detailed questions. |
 | `legal-rag` | Build and measure retrieval (RAG) over legal text: extraction, chunking, embedding, retrieval, validity and citations. |
 | `mermaid-diagrams` | Create, edit, and validate Mermaid diagrams. |
@@ -50,6 +51,8 @@ its own schedule, so a merged change here reaches every machine on its next
 profile update.
 
 Technical writing uses `asd-std100` for Danish or `asd-ste100` for English.
+Danish documents for human readers (management notes, plans, appendices) use
+`dansk-formulering`; text an agent or tool must interpret stays with `asd-std100`.
 `asd-ste100` is third-party (danyuchn/asd-ste100-skill), so devsetup pins and
 installs it beside these skills rather than copying it here. Both skills ask
 for Danish or English unless the user already chose for the task, then load
